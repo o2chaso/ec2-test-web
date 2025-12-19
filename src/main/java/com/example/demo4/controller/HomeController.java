@@ -20,7 +20,7 @@ public class HomeController {
 
   @GetMapping("/")
   public String indexGet() {
-    return "/index";
+    return "index";
   }
 
   @GetMapping("/exam/hello")
