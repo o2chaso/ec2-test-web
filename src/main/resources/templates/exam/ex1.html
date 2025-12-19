@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>ex1.html</title>
+    <th:block th:insert="~{include/bs5}"></th:block>
+    <script>
+        'user strict'
+    </script>
+</head>
+<body>
+  <p><br/></p>
+  <div class="container">
+    <h2>ex1.html</h2>
+    <hr class="border-secondary">
+    <div class="mb-3">
+      <a th:href="@{/}" class="btn btn-success">홈으로</a>
+    </div>
+    <div>메세지1 : <span th:text="${message}"></span></div>
+    <div>받은 값 : <span th:text="${mid}"></span></div>
+    <hr class="border-secondary">
+    <div>
+      <a th:href="@{/exam/ex2(mid=${'o2chaso'})}" class="btn btn-primary">값전송(QueryString)</a>
+    </div>
+  </div>
+</body>
+</html>
